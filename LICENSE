@@ -1,0 +1,32 @@
+ROSSIUM Optimizer
+Copyright (c) 2026 ROSSIUM. Todos los derechos reservados. / All rights reserved.
+
+ESPAÑOL
+
+Este software es propiedad de ROSSIUM. Se permite descargar y usar el ejecutable publicado
+en las Releases oficiales de este repositorio en equipos propios.
+
+Sin autorización previa y por escrito de ROSSIUM no está permitido:
+  - descompilar, modificar o crear obras derivadas del software, salvo donde la ley lo permita;
+  - redistribuir, vender, sublicenciar o publicar el software o versiones modificadas;
+  - eliminar avisos de autoría, marcas o la identidad de ROSSIUM.
+
+EL SOFTWARE SE ENTREGA «TAL CUAL», SIN GARANTÍAS DE NINGÚN TIPO. ROSSIUM NO RESPONDE POR
+DAÑOS DERIVADOS DE SU USO, EN LA MEDIDA EN QUE LA LEY APLICABLE LO PERMITA.
+
+Los componentes de terceros incluidos (Inter, PresentMon, Avalonia, SkiaSharp, HarfBuzzSharp,
+ANGLE y BouncyCastle) se rigen por sus propias licencias.
+
+ENGLISH
+
+This software is the property of ROSSIUM. You may download and use the executable published in
+this repository's official Releases on your own computers.
+
+Without ROSSIUM's prior written permission you may not decompile, modify or create derivative
+works of the software, except where the law allows it; redistribute, sell, sublicense or publish the software or modified
+versions; or remove authorship notices, trademarks or ROSSIUM branding.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. TO THE EXTENT PERMITTED BY
+APPLICABLE LAW, ROSSIUM SHALL NOT BE LIABLE FOR ANY DAMAGES ARISING FROM ITS USE.
+
+Third-party components keep their own licenses.

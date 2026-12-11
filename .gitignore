@@ -1,5 +1,7 @@
 RossiumOptimizer.exe
 *.exe
-*.py
 *.pem
 .env*
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Comunidad y soporte en Discord
+    url: https://discord.gg/rossium
+    about: Preguntas de uso y ayuda de la comunidad.
+  - name: Reportar una vulnerabilidad
+    url: https://github.com/KendoXternal/rossium-optimizer/security/advisories/new
+    about: De forma privada, nunca en un issue público.

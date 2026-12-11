@@ -1,0 +1,33 @@
+name: Reportar un error
+description: Algo no funciona como debería.
+labels: [error]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Versión de ROSSIUM Optimizer
+      placeholder: "24.0.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Versión de Windows
+      placeholder: "Windows 11 23H2"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Qué pasó
+      description: Qué hiciste, qué esperabas y qué ocurrió. Incluye capturas si ayudan.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducirlo
+      placeholder: "1. Abro… 2. Pulso… 3. Aparece…"
+  - type: markdown
+    attributes:
+      value: "No pegues claves, contraseñas ni datos personales. Para fallos de seguridad usa SECURITY.md."
