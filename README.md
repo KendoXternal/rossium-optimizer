@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/KendoXternal/rossium-optimizer/releases/latest"><b>⬇ Descargar la última versión</b></a>
+  <a href="https://github.com/KendoXternal/rossium-optimizer/releases/latest/download/rossium-optimizer.exe"><b>⬇ Descargar la última versión</b></a>
   &nbsp;·&nbsp;
   <a href="CHANGELOG.md">Novedades</a>
   &nbsp;·&nbsp;
@@ -68,7 +68,7 @@ Cada release publica la huella SHA-256 del ejecutable. Compruébala en PowerShel
 Get-FileHash .\rossium-optimizer.exe -Algorithm SHA256
 ```
 
-El resultado debe coincidir con el archivo `rossium-optimizer.exe.sha256` de la misma release. Descarga el programa solo desde esta página.
+El resultado debe coincidir con el archivo `rossium-optimizer.exe.sha256` de la misma release. Windows SmartScreen puede mostrar una advertencia porque el ejecutable no tiene firma Authenticode. Descárgalo de GitHub y comprueba el SHA-256 antes de abrirlo.
 
 ## Versiones y actualizaciones
 
