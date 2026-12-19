@@ -48,21 +48,27 @@
 
 ## Descargar e instalar
 
-1. Entra en **[Releases](https://github.com/KendoXternal/rossium-optimizer/releases/latest)** y descarga `RossiumOptimizer.exe`.
-2. Ábrelo. Es un ejecutable único: no necesita instalador ni .NET instalado.
+1. Entra en **[Releases](https://github.com/KendoXternal/rossium-optimizer/releases/latest)** y descarga `rossium-optimizer.exe`.
+2. Ábrelo. Gratis funciona sin cuenta, Discord ni key y no caduca.
 3. Las acciones que cambian el sistema piden permisos de administrador y explican por qué.
 
 **Requisitos:** Windows 10 (1809 o posterior) u 11 de 64 bits.
+
+### Gratis y Premium
+
+- **Gratis** incluye análisis del PC, ajustes reversibles, overlay, Escudo ROSSIUM, Benchmark básico y una prueba de Autotune.
+- **Premium** añade Autotune ilimitado, recomendaciones avanzadas, OBS en un clic, historial de benchmarks y personalización avanzada.
+- Si ya tienes una key Premium, abre **Licencia y actualizaciones → Activar Premium** y pégala. Si ya la activaste en el equipo y sigue vigente, se recupera al abrir.
 
 ### Verificar la descarga
 
 Cada release publica la huella SHA-256 del ejecutable. Compruébala en PowerShell:
 
 ```powershell
-Get-FileHash .\RossiumOptimizer.exe -Algorithm SHA256
+Get-FileHash .\rossium-optimizer.exe -Algorithm SHA256
 ```
 
-El resultado debe coincidir con el archivo `RossiumOptimizer.exe.sha256` de la misma release. Descarga el programa solo desde esta página.
+El resultado debe coincidir con el archivo `rossium-optimizer.exe.sha256` de la misma release. Descarga el programa solo desde esta página.
 
 ## Versiones y actualizaciones
 

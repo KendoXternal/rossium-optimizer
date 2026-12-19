@@ -2,6 +2,20 @@
 
 Todas las versiones de ROSSIUM Optimizer. Cada una se publica en [Releases](https://github.com/KendoXternal/rossium-optimizer/releases) con su ejecutable y su huella SHA-256.
 
+## v25.0.0 · Gratis permanente, activación Premium y nuevo diagnóstico
+
+- **Gratis permanente**: abre el programa sin cuenta, Discord ni key. Incluye análisis del equipo, ajustes reversibles y funciones básicas de medición.
+- **Activa Premium con tu key**: las licencias vigentes guardadas se recuperan al abrir. Para pegar una existente, abre «Licencia y actualizaciones». Si vence, puedes seguir usando Gratis.
+- **Protección**: el cliente de producción usa el servidor oficial para activar Premium y comprueba la licencia firmada y su equipo. Las descargas desde el programa exigen firma y SHA-256.
+
+- **Microtirones medidos de verdad**: la prueba ahora usa el temporizador de alta resolución de Windows y un hilo de prioridad crítica, así que ya no depende del reloj de 15,6 ms ni de si la ventana de ROSSIUM está en segundo plano. Antes, en algunos PC salían retrasos de ~15 ms que se achacaban por error a los controladores.
+- **ROSSIUM te dice la causa, no solo el síntoma**: distingue si los tirones vienen de los controladores (DPC e interrupciones) o de Windows repartiendo mal la CPU, te muestra los programas que más procesador usaron durante la prueba y, si ya rastreaste «DPC por controlador», cruza los dos resultados en una conclusión clara («no es un controlador» o «el sospechoso es…»).
+- **DPC por controlador con criterio realista**: hasta 1 ms es normal, de 1 a 2 ms puede cortar el audio y desde 2 ms causa tirones (antes avisaba desde 0,5 ms). Nombres más claros, con descripción de más controladores (AMD Crash Defender, audio HDMI, red Intel/Killer, Wi-Fi, Defender, criptografía de Windows…) y la columna de nombres más ancha.
+- **Nuevo aviso: monitor conectado a la placa base**: si tienes tarjeta gráfica pero el cable del monitor va a la placa, ROSSIUM te lo dice (es la mejora de FPS más grande posible y es gratis). También avisa si la gráfica no tiene driver instalado. Ambos aparecen en «Tu PC» y en «¿Listo para jugar?».
+- **«Tu PC» reconoce mejor tu equipo**: portátiles Intel de 10.ª a 13.ª gen con 4 cifras (i5-1135G7, i7-1260P…), Ryzen G de sobremesa (5600G, 8700G) ya no se tratan como portátil, arquitectura correcta de los Ryzen de portátil 5000 y 7000, Ryzen AI, Core Ultra de portátil, Radeon Vega 56/64 y gráficos integrados de AMD. El texto de la RAM y la pieza que más limita son más precisos.
+- **Análisis de juego**: si tus FPS están clavados a los Hz del monitor (o a la mitad), te dice que es V-Sync o un límite de FPS en lugar de buscar un cuello de botella. El gráfico de tiempos de fotograma ya no esconde los tirones al resumir sesiones largas.
+- **Detalles**: las tarjetas del Análisis del PC explican qué pulsar antes de medir (ya no salen vacías), las cifras no se parten entre líneas, «¿Listo para jugar?» avisa también con menos de 20 GB libres y la Ficha de tu PC muestra «sin activar» cuando no hay licencia.
+
 ## v24.0.0 · Guía ROSSIUM, Ficha de tu PC y personalización Premium
 
 - **Nueva «Guía ROSSIUM»**: «Tu camino ROSSIUM» con los pasos que tu PC necesita y cuáles ya hiciste (analizar el PC, Chequeo 360, Escudo, Benchmark, aplicar lo recomendado, modo, perfil de juego, Autotune, BIOS, entrenamiento y directo si transmites), con el siguiente paso recomendado y su porcentaje completado. Además, «Todo lo que hace ROSSIUM»: cada sección con para qué sirve y cuándo usarla, con buscador, y preguntas frecuentes (anticheat, deshacer, key, Premium, administrador, FPS reales y soporte).
