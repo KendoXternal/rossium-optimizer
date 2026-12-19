@@ -2,7 +2,7 @@
 
 **Optimiza y diagnostica tu PC con Windows** para jugar y trabajar. Revisa tu hardware, entiende qué ajustes convienen y compara mediciones reales antes y después.
 
-[Descargar ROSSIUM Optimizer 24.0.0](https://github.com/KendoXternal/rossium-optimizer/releases/download/v24.0.0/rossium-optimizer.exe) · [Ver todas las versiones](https://github.com/KendoXternal/rossium-optimizer/releases) · [Web oficial](https://rossium.xyz/key-gratis)
+[Descargar la última versión](https://github.com/KendoXternal/rossium-optimizer/releases/latest/download/rossium-optimizer.exe) · [Ver todas las versiones](https://github.com/KendoXternal/rossium-optimizer/releases) · [Web oficial](https://rossium.xyz/key-gratis)
 
 ## Qué incluye
 
@@ -29,14 +29,8 @@ Hay licencias de 7 días, 30 días, 1 año y de por vida. La compra y la gestió
 
 ## Descargar y verificar
 
-1. Descarga rossium-optimizer.exe desde la sección [Releases](https://github.com/KendoXternal/rossium-optimizer/releases/latest).
-2. Comprueba el SHA-256 publicado en la misma release. Para la versión **24.0.0**, el valor es:
-
-   ~~~text
-   FA1FCF8C57DD732CFF8CA4E6BC0DE73954C37D16BF7F896FF4C8F0D05BF11F2B
-   ~~~
-
-3. En PowerShell, comprueba el archivo con:
+1. Descarga rossium-optimizer.exe desde [la última release](https://github.com/KendoXternal/rossium-optimizer/releases/latest).
+2. En esa misma release, compara el SHA-256 publicado con el archivo descargado. En PowerShell:
 
    ~~~powershell
    Get-FileHash .\rossium-optimizer.exe -Algorithm SHA256
